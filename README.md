@@ -21,6 +21,7 @@ Outside work, I build independent tools and contribute to game preservation. If 
 - **[Quick Cam Preview](https://github.com/mateusgiordani/quick-cam-preview)** — A browser tool for testing webcams and capture cards. [Live demo](https://mateusgiordani.github.io/quick-cam-preview/).
 - **[Digimon Story: Time Stranger Save Converter](https://github.com/mateusgiordani/digimon-time-stranger-ps5-to-pc-save-converter)** — A Python tool for converting decrypted PS5 saves to PC.
 - **[Digimon World 2003 Decompilation](https://github.com/mateusgiordani/dw3-decomp-expanded)** — An earlier game preservation project focused on matching the original PAL game code in C. The [v0.2.0 verification report](https://github.com/mateusgiordani/dw3-decomp-expanded/blob/main/reports/milestone-1-v0.2.0.md) documents the build and byte comparisons for the Card Cage overlays.
+- **[Tiger Lake-H ES Hyper-V Workaround](https://github.com/mateusgiordani/tiger-lake-h-es-hyper-v-fix)** — A documented Windows boot workaround for Hyper-V and WSL 2, tested on an Erying Polestar HM570.
 
 ## For the Culture
 
