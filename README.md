@@ -4,13 +4,15 @@ I build API integrations and data pipelines with Python. My work spans ETL, data
 
 Outside work, I build independent tools and contribute to game preservation. If an idea makes me laugh, there's a good chance I'll build an API for it.
 
-## Featured experiment · DLSS in GTA VI on a base PS5
+## Featured experiment · HelixFX on a base PS5
 
-I integrated HelixSR into the ViceFX rendering pipeline. To the best of my knowledge, this is the first public demonstration of NVIDIA DLSS Model E running live in GTA VI on a base PS5 with original system software (firmware 11.40) via HelixSR, ViceFX and ps5vk.
+I used HelixSR to integrate two NVIDIA upscalers into [HelixFX](https://github.com/mateusgiordani/ps5-helixfx) on a base PS5 — **DLSS 3.7 (Model E)** and **DLSS 4 (Model K)**.
+
+For the GTA VI demo, I integrated HelixSR into the ViceFX rendering pipeline. To the best of my knowledge, this is the first public demonstration of DLSS 3.7 (Model E) running live in GTA VI on a base PS5 with original system software (firmware 11.40) via HelixSR, ViceFX and ps5vk.
 
 I prepared the model on a PC. The PS5 GPU reconstructed each frame locally from 1080p to 1440p. ViceFX MOTION handled frame generation.
 
-[Watch the single-take demo](https://youtu.be/miZkKLN0IvU) · [Read the announcement](https://github.com/mateusgiordani/helixsr-ps5-showcase/blob/main/ANNOUNCEMENT.md) · [Measurements and limitations](https://github.com/mateusgiordani/helixsr-ps5-showcase/blob/main/RESULTS.md)
+[Watch the single-take Model E demo](https://youtu.be/miZkKLN0IvU) · [Read the announcement](https://github.com/mateusgiordani/helixsr-ps5-showcase/blob/main/ANNOUNCEMENT.md) · [Measurements and limitations](https://github.com/mateusgiordani/helixsr-ps5-showcase/blob/main/RESULTS.md)
 
 ## Tech Stack & Interests
 
